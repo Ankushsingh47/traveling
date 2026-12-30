@@ -1,0 +1,18 @@
+{
+  "name": "wildroot-expeditions",
+  "version": "1.0.0",
+  "description": "Wildroot — Guided nature expeditions, eco stays, membership, and tree-planting platform.",
+  "main": "server.js",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node tests/smoke.test.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "pg": "^8.13.3"
+  }
+}
